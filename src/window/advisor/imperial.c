@@ -95,7 +95,7 @@ static void draw_request(const grid_box_item *item)
         image_draw(resource_get_data(RESOURCE_WEAPONS)->image.icon, item->x + 12, item->y + 10, COLOR_MASK_NONE, SCALE_NONE);
         int width = lang_text_draw(52, 72, item->x + 42, item->y + 6, FONT_NORMAL_WHITE);
         empire_city *city = empire_city_get(city_military_distant_battle_city());
-        const uint8_t *city_name = empire_city_get_name(city);
+        const uint8_t *city_name = empire_city_get_display_name(city);
         text_draw(city_name, item->x + 42 + width, item->y + 6, FONT_NORMAL_WHITE, 0);
         int strength_text_id;
         int enemy_strength = city_military_distant_battle_enemy_strength();
